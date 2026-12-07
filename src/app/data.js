@@ -120,7 +120,8 @@ export const projectsData = [
     description:
       "Unity video game built from scratch with C# and custom pixel art",
     date: "2022-01-01",
-    demoLink: "https://simmer.io/@jrme421/the-kojima-code",
+    demoLink: "https://jrme421.itch.io/the-kojima-code",
+    videoLink: "https://www.youtube.com/watch?v=z3dIS1JDwPw",
   },
   {
     id: 14,
