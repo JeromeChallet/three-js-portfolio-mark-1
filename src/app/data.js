@@ -21,7 +21,7 @@ export const projectsData = [
     id: 31,
     name: "Rakuten Pay SmartApp",
     description:
-  "Modernization of customer-facing fashion pages using React, Redux, and TypeScript.",
+      "Modernization of customer-facing fashion pages using React, Redux, and TypeScript.",
     date: "2026-12-08",
     demoLink: "https://smartpay-xi-nine.vercel.app/",
   },
