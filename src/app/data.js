@@ -17,6 +17,14 @@ Websites:
 */
 
 export const projectsData = [
+    {
+    id: 31,
+    name: "Rakuten Pay SmartApp",
+    description:
+      "Mobile-first payment application proof of concept designed to explore the architectural, technical and user experience challenges associated with modern digital payment applications",
+    date: "2026-12-08",
+    demoLink: "https://smartpay-xi-nine.vercel.app/",
+  },
   {
     id: 30,
     name: "Rakuten Fashion",
